@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or reference these study scripts, please cite them as follows:"
+title: "pinns-deepxde-studies: Educational Physics-Informed Neural Networks Implementations"
+authors:
+  - family-names: "Dakuzaku"
+    given-names: "Mateus Mitsuo Goto"
+    orcid: "https://orcid.org/0000-0002-9583-4547"
+url: "https://github.com/MateusMitsuo/pinns-deepxde-studies.git"
+date-released: 2026-12-26
+version: 1.0.0

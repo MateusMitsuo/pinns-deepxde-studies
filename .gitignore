@@ -1,0 +1,16 @@
+*.py[cod]
+*$py.class
+*.pdf
+*.png
+*.jpg
+*.ckpt
+*.pt
+*.pth
+*.dat
+.ipynb_checkpoints/
+.vscode/
+.idea/
+__pycache__/
+results/
+figures/
+data/
